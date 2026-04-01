@@ -30,3 +30,6 @@ This is all just Resident Evil 6 but it's kind of the only game I know that has 
 ![374341875](https://github.com/user-attachments/assets/b7055eef-6966-4b19-82d5-52536841f6c4)
 
 ![maxresdefault (1)](https://github.com/user-attachments/assets/5f54c443-4d97-4af0-8a08-87b02e7e6ef5)
+
+## Moodboard
+<img width="1080" height="690" alt="image" src="https://github.com/user-attachments/assets/a466381d-78c2-41bd-869b-523b1fd64855" />
