@@ -1,4 +1,4 @@
-Unfortunately, the page on the side do not follow the chronological order and Github does not allow me to do so. Here are a table of contents if you would rather navigate from this page instead.
+Unfortunately, the page on the side do not follow the chronological order and Github does not allow me to do so. Here are a table of contents if you would rather navigate from this page instead. There will also be a custom sidebar with these in the right order (though, not as fancy as Github's sidebar... seriously, let your users sort the official sidebar manually)
 
 [1. Research](https://github.com/VN-That1Guy/Quake_SP-Map/wiki/1.-Research)
 
