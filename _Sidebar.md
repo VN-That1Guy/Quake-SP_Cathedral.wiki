@@ -1,4 +1,6 @@
-[1. Research](https://github.com/VN-That1Guy/Quake_SP-Map/wiki/1.-Research)
+# [1. Research](https://github.com/VN-That1Guy/Quake_SP-Map/wiki/1.-Research)
+
+## [Theme](https://github.com/VN-That1Guy/Quake-SP_Cathedral/wiki/1.-Research#theme)
 
 [2. Credits](https://github.com/VN-That1Guy/Quake_SP-Map/wiki/2.-Credits)
 
